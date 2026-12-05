@@ -8,3 +8,5 @@
 - 本地预览：`python3 -m http.server 8088`，打开 `http://localhost:8088/`
 
 内容为阅读整理，不作学术引用依据。
+
+线上地址：<https://idealismo10.github.io/yingzao-zhiyi/>
