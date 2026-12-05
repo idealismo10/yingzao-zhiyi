@@ -1,0 +1,17 @@
+{
+  "name": "营造之意",
+  "short_name": "营造之意",
+  "description": "从梁思成与林徽因的测绘、结构与建筑意出发，看一座殿、一台手机、一辆汽车、一只手表如何站住、如何说话、如何被记住。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1a2c44",
+  "background_color": "#1a2c44",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
